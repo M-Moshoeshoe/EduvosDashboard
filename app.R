@@ -7,7 +7,7 @@ library(tidyr)
 library(DT)
 
 #loading the dataset
-file_path <- "C:\\Users\\HP\\Documents\\Question1\\cleaned_graduate_survey.csv"
+file_path <- "cleaned_graduate_survey.csv"
 df <- read.csv(file_path, stringsAsFactors = FALSE)
 
 #define function in order to process categorical columns

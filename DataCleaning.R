@@ -2,7 +2,7 @@
 library(tidyverse)
 
 #reading the dataset
-df <- read.csv("C:\\Users\\HP\\Downloads\\graduate_survey.csv", stringsAsFactors = FALSE)
+df <- read.csv("graduate_survey.csv", stringsAsFactors = FALSE)
 
 #Selecting only the relevant columns
 df <- df %>%

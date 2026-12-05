@@ -1,61 +1,47 @@
+# Graduate employment dashboard
 
-<h1># Eduvos IT Graduate Analysis Shiny App</h1>
+An R Shiny dashboard of a survey of Eduvos IT graduates. It shows which
+programming languages, databases, web frameworks and cloud platforms graduates
+use, and the employment rate by study field. Built for my BSc Data Science at
+Eduvos (2025).
 
+![Dashboard home](https://i.imgur.com/QA72jZe.png)
 
+## What it shows
 
-<h2>Description</h2>
-Welcome to the Eduvos IT Graduate Analysis Shiny app! This interactive tool helps you explore the key insights from a survey of IT graduates. It gives you a fun and easy way to visualize what tools, job roles, industries, and employment rates are common among IT graduates.
+- The most used programming languages, databases, web frameworks and cloud platforms.
+- Employment by study field: IT, computer science and data science.
 
-In this app you will find visualizations for things like:
- <br />
- 
-<h2>Project Goal and how to run it </h2>
-  
-The goal of this project is to explore the key insights from a survey of IT graduate, in a viasualistic manner to know what tools, job roles etc that are common amongst IT graduates.
-- install R and Rstudio
-- install required packages
-- clone or download repository
-- Run Dashboard 
-- Open Rstudio , Run Shinny app and enjoy
+## Data
 
-<h2>🔍 In this app you will find visualizations for things like:</h2>
-  
-The project follows these steps:  
+`cleaned_graduate_survey.csv` is in this repo: about 10,800 survey responses
+and 13 columns, from campus and study field to tools used and employment status.
+`DataCleaning.R` produced it from the raw `graduate_survey.csv`, which is not
+included.
 
-</b> 1️⃣.The most popular programming languages used by graduates.  
+## Run it
 
-2️⃣. The most common databases and web frameworks. 
+In R:
 
-3️⃣. The cloud platforms graduates rely on.  
+```r
+install.packages(c("shiny", "shinydashboard", "ggplot2", "dplyr", "tidyr", "DT"))
+shiny::runGitHub("graduate-employment-dashboard", "M-Moshoeshoe")
+```
 
-4️⃣. Employment trends across different study fields.
+Or clone the repo and run `shiny::runApp()` in its folder.
 
-**Features Include**
-Programming Languages: See which programming languages are most popular among IT grads.
-Databases: Find out which databases graduates are using the most.
-Web Frameworks: Discover the top web frameworks used by graduates.
-Cloud Platforms: Check out which cloud platforms are most used by graduates.
-Employment Rate: View the employment rate by study field and status (employed vs. unemployed).
+## Files
 
+- `app.R`: the dashboard.
+- `DataCleaning.R`: selects the 13 columns and cleans the raw survey.
+- `data_visualization.R`: the same charts as static plots.
 
-<h2>Technologies Used</h2>
+## Screenshots
 
--R: The language that powers this app.
-Shiny: Framework for building the interactive app.
-ggplot2: The tool we used to create beautiful graphs and charts.
-tidyverse: A collection of R packages for handling and visualizing data.
-shinydashboard: Used to give the app its dashboard look and feel.
+Inside the dashboard:
 
-<h2>Screenshots from the Application:</h2>
+![Dashboard view](https://i.imgur.com/zgMZK17.png)
 
-<p align="center">
+Employment rate by study field:
 
-<img src="https://i.imgur.com/QA72jZe.png"/>
-<br />
-<br />
-DashBoard, toggle screen with a data insght visualization:  <br/>
-<img src="https://i.imgur.com/zgMZK17.png"/>
-<br />
-EmploymentRate:  <br/>
-<img src="https://i.imgur.com/oY7LCfr.png"/>
-<br />
+![Employment rate](https://i.imgur.com/oY7LCfr.png)

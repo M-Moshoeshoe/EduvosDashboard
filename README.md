@@ -2,7 +2,7 @@
 
 An R Shiny dashboard of a survey of Eduvos IT graduates. It shows which
 programming languages, databases, web frameworks and cloud platforms graduates
-use, and the employment rate by study field. Built for my BSc Data Science at
+use, and the employment rate by study field. Built for my BSc Information Technology (Data Science) at
 Eduvos (2025).
 
 ![Dashboard home](https://i.imgur.com/QA72jZe.png)
